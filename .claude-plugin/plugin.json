@@ -1,7 +1,7 @@
 {
   "name": "xodia",
   "displayName": "Xodia",
-  "version": "0.20.26",
+  "version": "0.20.27",
   "description": "Build and edit real-code websites in Xodia with your own AI: pages, sections, design, content, SEO and fixes, through the Xodia MCP server.",
   "author": {
     "name": "Zuzo Studio",
@@ -9,6 +9,7 @@
   },
   "homepage": "https://xodia.ai",
   "repository": "https://github.com/xodia-ai/xodia-skills",
+  "privacyPolicyUrl": "https://xodia.ai/privacy",
   "license": "MIT",
   "keywords": [
     "website",
